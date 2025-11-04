@@ -1,0 +1,63 @@
+Welcome to OpenAI Privacy Portal
+Last Updated:October 20, 2025
+Your Privacy, Your Choices
+At OpenAI, we believe you should remain in control of your personal data. That’s why we created this Privacy Portal – to make it easier for you to manage your information and exercise your privacy rights.
+
+Who can use this Privacy Portal
+This portal is intended for:
+
+Users of OpenAI’s consumer services, including ChatGPT Free, ChatGPT Plus, ChatGPT Pro and Sora, and
+
+People whose personal data appears in ChatGPT responses. 
+
+This portal does NOT apply to OpenAI’s business offerings including ChatGPT Enterprise, ChatGPT Business, ChatGPT Edu and our API platform. If you’ve purchased or subscribed to any of these services, please refer to your contractual documentation. If your ChatGPT account is linked to a business offering (e.g., if it is provided to you by your employer), this organization is responsible for managing personal data in the business account, and your privacy requests for this data should be directed to them, not to OpenAI.
+
+What you can do here
+You can exercise many of your privacy rights and choices directly in your account settings. This includes correcting or updating your information, accessing your information, deleting individual or all conversations, deleting your account, objecting to the use of your content to help train our models, among others. You can learn more about your controls here. 
+
+In addition, you can use this Privacy Portal to make the following types of requests:
+
+Download my personal data – If you have a ChatGPT account, you can obtain a copy of your personal data such as your account details, files you uploaded, files you generated, ChatGPT conversations, logs, and payment information, if added.
+
+Do not train on my content - If you want to permanently opt out of your content being used for model improvements, you can make a request here. 
+
+Delete my ChatGPT account – If you no longer want to use our services, you can request the deletion of your ChatGPT account.
+
+Delete my GPTs - If you created custom GTPs, you can request to delete them here.
+
+Remove my personal data from ChatGPT responses – If you see information about you in a ChatGPT response and want it removed, you can make such a request whether or not you have a ChatGPT account. We will review your submission and, if approved, will work to prevent that information from appearing in ChatGPT responses going forward.
+
+If the type of request you’re looking for is not listed above or if you’d like to learn more or have any other questions or queries, we encourage you to head to your account settings, read our Help Center and Privacy Policy, or reach us at privacy@openai.com and we’ll be happy to help! 
+
+If you would like to submit a request on behalf of another person, please email your request to privacy@openai.com.
+
+How to submit a request
+Submitting a request is easy:
+
+Click "Make a Privacy Request" (top right on desktop, bottom of your screen on mobile).
+
+Select a method to verify your account (e.g. if you are logging in using your email address, select “Email Address”).
+
+Choose your request type.
+
+Follow any additional steps (e.g. you may need to verify your identity or provide additional details).
+
+That’s it! Our team will take it from here. You’ll receive an email once your request has been processed.
+
+Learn more & get help
+If you’re curious about how OpenAI collects and uses personal data, we encourage you to check out some of our resources:
+
+OpenAI Privacy Policy: Our Privacy Policy provides detailed information about our data handling practices, including what data we collect and how we use it.​ It gives you a complete picture of our privacy commitments.
+
+Information Notice on How our Models are Developed: This Help Center article explains how data is used to train AI models and answers common questions. 
+
+How your data is used to improve model performance: This Help Center article explains how your content is used to improve ChatGPT model performance. 
+
+Data Controls FAQ: This Help Center article explains how you can change the settings in your ChatGPT account to turn off model improvements and how to manage Temporary Chats. 
+
+Sora - Data Controls FAQ: This Help Center article explains how you can change the settings in your Sora account to turn off model improvements.
+
+Temporary Chat FAQ: This Help Center article explains what Temporary Chats are and how to use them.
+
+OpenAI Privacy Support: We’re here to help and want to make sure you feel informed and confident about your privacy rights and choices at every step. If you need assistance or have specific questions that aren’t addressed elsewhere, you can always contact us at privacy@openai.com.
+

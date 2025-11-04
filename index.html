@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Privacy Policy</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- You technically don't need p5.js anymore, but you can leave it if you want -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/rita"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p>Last updated: November 2025</p>
+
+      <div class="button-row">
+        <div id="revealButton" class="header-btn">Reveal</div>
+        <div id="sourcesButton" class="header-btn">Sources</div>
+      </div>
+
+      <div id="sourcesMenu">
+        <h4>Data Sources</h4>
+        <div id="sources"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav>
+        <ul id="toc"></ul>
+      </nav>
+
+      <main id="policy">
+        <!-- Generated policy text appears here -->
+      </main>
+    </div>
+
+    <!-- Draggable side panel -->
+    <div class="panel" id="panel">
+      <div class="panel-header" id="panelHeader">
+        <span id="panelTitle">Source Text</span>
+        <button class="close-btn" id="closePanel">×</button>
+      </div>
+      <div class="panel-body" id="panelBody"></div>
+    </div>
+
+    <!-- Floating Similarity Window -->
+<div id="similarityPopup" class="similarity-popup">
+    <div id="simTitle">Similarity Match</div>
+    <div id="simBody"></div>
+  </div>
+  
+
+    <footer>
+      <div id="legend"></div> <!-- optional; currently unused, safe to leave empty -->
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

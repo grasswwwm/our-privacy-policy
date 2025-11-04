@@ -1,0 +1,290 @@
+:root {
+    --yellow: #f7f86c;
+    --gray: #555;
+    --light-gray: #f5f5f5;
+    --highlight: #ffec9f;
+  }
+  
+  /* --- Base --- */
+  body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: white;
+    color: #111;
+  }
+  
+  /* --- Header --- */
+  header {
+    position: relative;
+    background: var(--yellow);
+    padding: 30px 40px;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+  
+  header p {
+    margin: 5px 0 0 0;
+    color: var(--gray);
+  }
+  
+  /* --- Header Buttons --- */
+  .button-row {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 30px;
+    right: 40px;
+  }
+  
+  .header-btn {
+    background: #111;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  
+  .header-btn:hover {
+    background: #333;
+  }
+  
+  /* --- Sources dropdown --- */
+  #sourcesMenu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 40px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 10px 14px;
+    width: 220px;
+    z-index: 1000;
+  }
+  
+  #sourcesMenu h4 {
+    font-size: 13px;
+    margin: 4px 0 6px 0;
+    color: #555;
+    font-weight: 600;
+  }
+  
+  /* --- Layout --- */
+  .layout {
+    display: flex;
+    gap: 24px;
+    padding: 40px;
+  }
+  
+  nav {
+    width: 200px;
+    position: sticky;
+    top: 120px;
+    align-self: flex-start;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav li {
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  nav a {
+    color: #111;
+    text-decoration: none;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  main {
+    flex: 1;
+    max-width: 700px;
+  }
+  
+  main h2 {
+    margin-top: 40px;
+    font-size: 24px;
+  }
+  
+  main p {
+    line-height: 1.6;
+  }
+  
+  /* --- Sources list items --- */
+  .source {
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 5px;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .source:hover {
+    background: #eee;
+  }
+  
+  /* --- Draggable Panel --- */
+  .panel {
+    position: fixed;
+    right: 40px;
+    top: 120px;
+    width: 340px;
+    max-height: 70vh;
+    background: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    display: none;
+    flex-direction: column;
+    z-index: 999;
+  }
+  
+  .panel-header {
+    background: #fff;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: grab;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .panel-body {
+    padding: 12px;
+    overflow: auto;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  
+  .close-btn {
+    background: #eee;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 3px 6px;
+  }
+  
+  /* --- Sentences --- */
+  .sentence {
+    transition: background 0.2s, outline 0.2s;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 1px 3px;
+  }
+  
+  /* Disable interaction when not revealed */
+  body:not(.reveal-mode) .sentence {
+    pointer-events: none;
+  }
+  
+  /* Hover state */
+  .sentence.hovered {
+    background: #fffbd1;
+    outline: 1px solid #d8d8d8;
+  }
+  
+  /* Locked state */
+  .sentence.locked {
+    background: #ffe45b !important;
+    outline: 2px solid #d6b100;
+  }
+  
+  /* Word-level overlap highlight */
+  /* --- Highlights --- */
+.word-match {
+    position: relative;
+    border-bottom: 2px solid transparent; /* hidden by default */
+    background: none;
+    transition: border-color 0.2s, background 0.2s;
+    cursor: help;
+  }
+  
+  /* Only show underlines when Reveal mode is active */
+  body.reveal-mode .word-match {
+    border-bottom-color: var(--dynamic-highlight, #ffd84d);
+  }
+  
+  /* Subtle hover effect while in reveal mode */
+  body.reveal-mode .word-match:hover {
+    background: rgba(255, 236, 128, 0.3);
+  }
+  
+  /* Legend (optional, currently unused) */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 13px;
+  }
+  
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  .legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+  }
+  
+
+  /* --- Floating Similarity Popup --- */
+.similarity-popup {
+    position: absolute;
+    display: none;
+    max-width: 300px;
+    background: #fffef8;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    z-index: 9999;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  .similarity-popup #simTitle {
+    font-weight: 700;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  .similarity-popup #simBody {
+    font-size: 13px;
+    color: #444;
+  }
+  
+  /* --- Ensure the draggable panel stays below similarity --- */
+  .panel {
+    z-index: 9998 !important;
+  }
+
+  main h2 {
+    margin-top: 60px;
+    font-size: 22px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    color: #222;
+  }
+  
