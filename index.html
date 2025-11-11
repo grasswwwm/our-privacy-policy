@@ -5,14 +5,96 @@
     <title>Privacy Policy</title>
     <link rel="stylesheet" href="style.css" />
 
-    <!-- You technically don't need p5.js anymore, but you can leave it if you want -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/rita"></script>
   </head>
   <body>
+    <!-- Initial Consent Modal -->
+    <div id="initialModal" class="modal show">
+      <div class="modal-content initial-modal-content">
+        <h2>Welcome</h2>
+        <div class="modal-body">
+          <p>Before you proceed, you must read and agree to all sections of our Privacy Policy.</p>
+          <p>You will need to review each section in order and confirm your agreement.</p>
+          <p style="margin-top: 20px;"><strong>Type "I understand" below to continue:</strong></p>
+        </div>
+        <input type="text" id="initialInput" placeholder="Type here..." style="width: 100%; padding: 12px; margin-bottom: 12px; border: 2px solid #ccc; border-radius: 2px; font-size: 16px; box-sizing: border-box;">
+        <button id="initialAgreeBtn" class="confirm-btn" disabled>Continue</button>
+      </div>
+    </div>
+
     <header>
       <h1>Privacy Policy</h1>
       <p>Last updated: November 2025</p>
+    </header>
+
+    <div class="layout">
+      <nav>
+        <ul id="toc"></ul>
+      </nav>
+
+      <main id="policy">
+        <div id="loadingIndicator" class="loading-indicator">
+          <p>Loading privacy policy...</p>
+          <div class="loading-spinner"></div>
+        </div>
+        <div id="instructions" class="instructions" style="display: none;">
+          <p><strong>Click on each section header below to agree to our policy.</strong></p>
+          <p>You must complete all sections to proceed.</p>
+        </div>
+      </main>
+    </div>
+
+    <div class="panel" id="panel">
+      <div class="panel-header" id="panelHeader">
+        <span id="panelTitle">Source Text</span>
+        <button class="close-btn" id="closePanel">×</button>
+      </div>
+      <div class="panel-body" id="panelBody"></div>
+    </div>
+
+<div id="similarityPopup" class="similarity-popup">
+    <div id="simTitle">Similarity Match</div>
+    <div id="simBody"></div>
+  </div>
+
+    <!-- Error Message Toast -->
+    <div id="errorToast" class="error-toast">
+      <span id="errorMessage"></span>
+    </div>
+
+    <!-- Feedback Widget -->
+    <div id="feedbackWidget" class="feedback-widget">
+      <button class="feedback-close" id="feedbackClose">×</button>
+      <div class="feedback-content">
+        <p class="feedback-question">Is this helpful?</p>
+        <div class="feedback-buttons">
+          <button class="feedback-btn feedback-happy" id="feedbackHappy">
+            <span class="emoji">😊</span>
+          </button>
+          <button class="feedback-btn feedback-sad" id="feedbackSad">
+            <span class="emoji">😞</span>
+          </button>
+        </div>
+      </div>
+      <div class="feedback-thank-you" id="feedbackThankYou" style="display: none;">
+        <p>Thank you for your feedback!</p>
+      </div>
+    </div>
+
+    <!-- Modal for Section Confirmation -->
+    <div id="sectionModal" class="modal">
+      <div class="modal-content">
+        <h2 id="modalTitle">Please Confirm</h2>
+        <div id="modalBody" class="modal-body"></div>
+        <div id="timerDisplay" class="timer-display">Please read for <span id="timeLeft">5</span> seconds...</div>
+        <button id="confirmBtn" class="confirm-btn" disabled>Confirm & Continue</button>
+      </div>
+    </div>
+
+
+    <footer>
+      <div id="legend"></div>
 
       <div class="button-row">
         <div id="revealButton" class="header-btn">Reveal</div>
@@ -23,36 +105,6 @@
         <h4>Data Sources</h4>
         <div id="sources"></div>
       </div>
-    </header>
-
-    <div class="layout">
-      <nav>
-        <ul id="toc"></ul>
-      </nav>
-
-      <main id="policy">
-        <!-- Generated policy text appears here -->
-      </main>
-    </div>
-
-    <!-- Draggable side panel -->
-    <div class="panel" id="panel">
-      <div class="panel-header" id="panelHeader">
-        <span id="panelTitle">Source Text</span>
-        <button class="close-btn" id="closePanel">×</button>
-      </div>
-      <div class="panel-body" id="panelBody"></div>
-    </div>
-
-    <!-- Floating Similarity Window -->
-<div id="similarityPopup" class="similarity-popup">
-    <div id="simTitle">Similarity Match</div>
-    <div id="simBody"></div>
-  </div>
-  
-
-    <footer>
-      <div id="legend"></div> <!-- optional; currently unused, safe to leave empty -->
     </footer>
 
     <script src="script.js"></script>
